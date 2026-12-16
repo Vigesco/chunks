@@ -1,6 +1,6 @@
-# Work on this mod
+# Work on Vigesco Chunks
 
-Use JDK 21 and the checked-in Gradle wrapper. Keep the minimal mod runnable before and after initialisation.
+Use JDK 21 and the checked-in Gradle wrapper.
 Follow [Vigesco Gradle conventions](https://github.com/Vigesco/gradle-conventions/tree/main/docs/developers).
 Keep identity and platform pins in `vigesco.toml`. Never edit the generated descriptor.
 
@@ -12,7 +12,6 @@ Document breaking API changes and migrate saved data before changing persistent 
 Run `./gradlew clean build`, `./gradlew runData`, and `./gradlew runGameTestServer`.
 Verify the server reports at least one passing required test. Check client changes with `./gradlew runClient`
 and server changes with `./gradlew runServer`. Keep the development server on loopback.
-For template changes, run `python3 scripts/smoke.py` in the original template with Python 3.11 or later.
 
 Update the player and developer guides with each feature. Describe gameplay, items, blocks, configuration,
 and compatibility where relevant. Document integration points and link any published API reference.

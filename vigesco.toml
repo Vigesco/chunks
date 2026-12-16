@@ -1,6 +1,6 @@
 [mod]
-id = "vigesco_template"
-name = "Vigesco: Template"
+id = "vigesco_chunks"
+name = "Vigesco Chunks"
 version = "0.1.0-SNAPSHOT"
 description = "A Vigesco mod for Minecraft 1.21.1."
 license = "All Rights Reserved"

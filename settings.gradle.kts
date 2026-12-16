@@ -8,4 +8,4 @@ pluginManagement {
 	}
 }
 
-rootProject.name = "vigesco-template"
+rootProject.name = "vigesco-chunks"

@@ -1,4 +1,4 @@
-package gg.vigesco.template;
+package gg.vigesco.chunks;
 
 import net.minecraft.gametest.framework.GameTest;
 import net.minecraft.gametest.framework.GameTestHelper;
@@ -7,7 +7,7 @@ import net.neoforged.neoforge.gametest.GameTestHolder;
 import net.neoforged.neoforge.gametest.PrefixGameTestTemplate;
 
 /** Checks the actual server load, including the generated loader descriptor. */
-@GameTestHolder(TemplateMod.ID)
+@GameTestHolder(ChunksMod.ID)
 @PrefixGameTestTemplate(false)
 public final class SmokeTests {
 	/** Minecraft creates a test holder when it invokes a GameTest. */
@@ -21,7 +21,7 @@ public final class SmokeTests {
 	 */
 	@GameTest(template = "empty")
 	public static void modLoads(GameTestHelper helper) {
-		helper.assertTrue(ModList.get().isLoaded(TemplateMod.ID), "Mod missing from the server");
+		helper.assertTrue(ModList.get().isLoaded(ChunksMod.ID), "Mod missing from the server");
 		helper.succeed();
 	}
 }
