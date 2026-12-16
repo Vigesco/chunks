@@ -1,24 +1,11 @@
-# Create a Vigesco mod
-
-Use **Use this template** on GitHub and clone the new repository. Install Python 3.11 or later
-and set `JAVA_HOME` to a JDK 21 installation. Run this command in the fresh copy before editing it.
-
-```sh
-python3 scripts/initialise.py --name "Vigesco: Postal" --id vigesco_postal --package gg.vigesco.postal
-```
-
-Use `--dry-run` to preview paths. Use lowercase Java package names and a lowercase mod ID
-of 2 to 64 letters, digits, or underscores, starting with a letter. The final package component
-sets the entry point name. The script converts underscores in the ID to hyphens for Maven.
-It removes these setup instructions and refuses a second run. You can build the original template unchanged.
-
-# Vigesco: Template
+# Vigesco Chunks
 
 Build this NeoForge mod for Minecraft 1.21.1 with JDK 21. On Windows, use `gradlew.bat` in place of `./gradlew`.
 The first build downloads and compiles Minecraft.
 
 ```sh
 ./gradlew clean build
+./gradlew runData
 ./gradlew runGameTestServer
 ./gradlew runClient
 ./gradlew runServer
@@ -32,7 +19,7 @@ The development server disables authentication and preserves existing settings.
 ## Change the mod
 
 Edit `vigesco.toml` for the description, version, licence, and platform versions.
-Keep `mod.id` equal to `TemplateMod.ID`. The [Gradle conventions](https://github.com/Vigesco/gradle-conventions)
+Keep `mod.id` equal to `ChunksMod.ID`. The [Gradle conventions](https://github.com/Vigesco/gradle-conventions)
 generate the loader descriptor. Add data providers before running `./gradlew runData`.
 Commit generated files under `src/generated/resources` and exclude the cache.
 
@@ -47,13 +34,13 @@ Use one plain H1, relative Markdown links with extensions, and absolute HTTPS im
 Run `node scripts/check-docs.mjs ../Website` with the [Website dependencies](https://github.com/Vigesco/Website#publish-a-guide) installed.
 
 Before publication, register both directories in Website's `packages/content/sources.json` at the same
-`mod/<slug>` mount. Update each site's mod index. Use `main` for development and a matching tag for stable guides.
+`mod/chunks` mount. Update each site's mod index. Use `main` for development and a matching tag for stable guides.
 Rebuild [Vigesco](https://vigesco.gg/) and [developer documentation](https://dev.vigesco.gg/) after changes.
 
 ## Stage a build locally
 
 Run `./gradlew clean build publishAllPublicationsToStagingRepository`.
-Inspect `build/staging/gg/vigesco/vigesco-template/`. For a local release rehearsal,
+Inspect `build/staging/gg/vigesco/vigesco-chunks/`. For a local release rehearsal,
 change the version in `vigesco.toml` to a stable version before staging. Restore the development version afterwards.
 
 The licence field uses the conventions example's temporary "All Rights Reserved" value.
